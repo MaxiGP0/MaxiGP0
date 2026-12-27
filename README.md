@@ -1,66 +1,44 @@
-<!-- Contenedor main -->
-<div align="center">
+<p align="right">
+  <img src="https://img.shields.io/badge/ES-Espa%C3%B1ol-1f6f86?style=for-the-badge" alt="Español">
+  <a href="https://github.com/MaxiGP0/MaxiGP0/blob/main/README.en.md"><img src="https://img.shields.io/badge/EN-English-8a99a6?style=for-the-badge" alt="English"></a>
+</p>
 
-  # Hi 👋 I'm Máximo Gomez Pessoa
+# Hola, soy Máximo 👋
 
-  > Currently pursuing a degree in Computer Science and building tools. <br/>
-  > Exploring a more serious side of programming.
+Soy Máximo Gomez Pessoa. Vivo en Rosario, Argentina, estudio Ciencias de la Computación en la UNR y trabajo como desarrollador full-stack. Tengo mi propio estudio, [PeGo dev](https://www.pegodev.com.ar/), desde donde diseño y programo webs y sistemas de gestión para pymes y comercios.
 
-  <br/>
+Me gusta entender cómo funcionan las cosas por dentro y armarlas: apps de escritorio, herramientas para agentes de IA, sistemas que se usan todos los días. Si tengo que elegir un lenguaje favorito, elijo **C**: me gusta manejar la memoria, los punteros y tener el control fino de lo que pasa abajo. Después me muevo entre Rust, TypeScript, Python y Kotlin según lo que pida el proyecto.
 
-  <!-- Animacion de texto SVG -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=296573&center=true&vCenter=true&width=435&lines=Computer+Science+Student;C,+Python+%26+Web+Developer;Linux+Enthusiast" alt="Typing SVG" />
+## Lo que estoy construyendo
 
-  <br/><br/>
+- **[RusTidal-desktop](https://github.com/MaxiGP0/RusTidal-desktop)**: cliente de escritorio no oficial de TIDAL, escrito en Rust con egui y mpv. Tiene instalador para Windows con actualizaciones automáticas firmadas, tarball para Linux, descargas offline y letras sincronizadas. La CI corre en Windows, Linux y macOS.
+- **[opencode-session-bridge](https://github.com/MaxiGP0/opencode-session-bridge)**: plugin para OpenCode v2 que abre, sigue y coordina otras sesiones de OpenCode como sesiones reales e independientes, que quedan en la lista y se pueden retomar después. Está en TypeScript, con tests y publicado en npm.
+- **[OpenBook](https://github.com/MaxiGP0/OpenBook)**: cuaderno de notas manuscritas para Android, local y sin nube, pensado para tablets modestas con lápiz capacitivo. Lo hago en Kotlin y Jetpack Compose; la 1.0.0 ya está firmada y el rendimiento está medido en una tablet real.
+- **[Modena](https://www.pegodev.com.ar/casos/modena) y [PeGo dev](https://www.pegodev.com.ar/)**: Modena es una PWA que ordena el circuito de pedidos de una distribuidora, desde la venta en la calle hasta la facturación y el control posterior. La entregué a un cliente y sigue en uso. PeGo dev es mi estudio, y PeGo es mi propio sistema de gestión de clientes, cobros y credenciales, hecho con Next.js, TypeScript y MongoDB.
 
-  <!-- Agrupacion para Stack Tecnologico -->
-  <p>
-   <!-- Lenguajes Principales -->
-   <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white" alt="C" />
-   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-    
-   <!-- Web & Frontend -->
-   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-    
-   <!-- Backend & BD -->
-   <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+## Otras cosas que hice
 
-  <br/>
-  
-   <!-- Herramientas y Entorno -->
-   <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=flat-square&logo=arch-linux&logoColor=white" alt="Arch Linux" />
-   <img src="https://img.shields.io/badge/NeoVim-57A143?style=flat-square&logo=neovim&logoColor=white" alt="NeoVim" />
-   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  </p>
+- **[egm-opencode](https://github.com/MaxiGP0/egm-opencode)**: adaptador no oficial del Elephant-Goldfish Model para OpenCode V2. Sirve para diseñar con contexto y revisar con subagentes de contexto fresco.
+- **Skills para OpenCode**: instaladores de un comando para [canvas-design](https://github.com/MaxiGP0/opencode-canvas-design-skill), [Graphify](https://github.com/MaxiGP0/opencode-graphify-skill), [MotionSites](https://github.com/MaxiGP0/opencode-motionsites-skill), [Reflect](https://github.com/MaxiGP0/opencode-reflect-skill) y [Stop Slop](https://github.com/MaxiGP0/opencode-stop-slop-skill). También hice [illustration-cleanup](https://github.com/MaxiGP0/opencode-illustration-cleanup-skill), un skill en Python que limpia ilustraciones planas: saca el fondo con BiRefNet, borra texto y logos con LaMa y exporta un PNG transparente.
+- **[Cuaderno Digital](https://github.com/MaxiGP0/cuaderno-digital)**: pizarra colaborativa en tiempo real con salas, roles, cursores en vivo, PDFs e imágenes. Node.js, Express, Socket.io y MongoDB.
+- **[LeadHunter](https://github.com/TomasCerdeyra/LeadHunter/pull/8)**: contribución al proyecto de Tomás Cerdeyra. Corregí un falso positivo del auditor para que una web larga con "próximamente" en el footer no termine marcada como "en construcción" (PR #8, mergeado).
+- **Sistema de gestión de inventario**: PWA offline-first para tomar pedidos en la calle, hacer picking y preparar la facturación, con cola idempotente y sincronización al reconectar. Es privado y está en uso.
+- **Manual de C optimizado**: una edición destilada del manual de C en LaTeX, con los bloques que más se usan, ejemplos compilados con `gcc` y una chuleta de bolsillo.
+- **Cosas chicas**: ajustes para que Firefox rinda en mi PC, un script que convierte el numpad en flechas, planillas semanales automatizadas en Google Sheets y un experimento en mi fork de Servo, con parche en GStreamer, para que YouTube reproduzca video con MSE en Windows.
 
-  
-  <br/><br/><br/><br/>
-  
+## Con qué trabajo
 
-  <!-- Redes y Contacto -->
-  <p>
-    <a href="https://www.linkedin.com/in/maximo-gomez-pessoa/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-maximo--gomez--pessoa-blue?style=flat-square&logo=linkedin"></a>
-    <a href="mailto:maximogomezpessoa@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-maximogomezpessoa@gmail.com-blue?style=flat-square&logo=gmail"></a><br/>
-    <a href="https://github.com/MaxiGP0"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-MaxiGP0-black?style=flat-square&logo=github"></a>
-  </p>
+- **Lenguajes**: C, Rust, TypeScript, Python y Kotlin.
+- **Web y datos**: Next.js, React, Node.js, MongoDB y PWAs offline-first.
+- **Herramientas**: Git y GitHub, OpenCode, Vitest, Playwright y GitHub Actions.
 
-</div>
+## Un poco más de mí
 
----
+- Estudio Ciencias de la Computación en la UNR, en Rosario, Argentina.
+- Quedé en 3.er puesto del NASA Space Apps Challenge 2023.
+- Hablo español nativo, inglés B1 y chino mandarín HSK 1.
+- Trabajo sobre Arch Linux con Qtile y Neovim; OpenCode es parte de mi día a día.
 
-<!-- Seccion de Setup -->
-<div align="left">
-  
-**My Setup & Technologies:**
-* 💻 **OS & Workspace:** Arch Linux w/ Qtile | Alacritty | Neovim
-* ⚙️ **Languages:** C | Python3 | JavaScript | Typescript
-* 🌐 **Platforms:** MongoDB | Vercel | Render  
-* 🛠 **Tools:** Git | GitHub | OpenCode
-  
-</div>
+## Contacto
 
----
-
-
+¿Charlamos? Escribime a [maximogomezpessoa@gmail.com](mailto:maximogomezpessoa@gmail.com) o encontrame en [LinkedIn](https://www.linkedin.com/in/maximo-gomez-pessoa/), [GitHub](https://github.com/MaxiGP0) o [pegodev.com.ar](https://www.pegodev.com.ar/).
