@@ -12,7 +12,7 @@ Me gusta entender cómo funcionan las cosas por dentro y armarlas: apps de escri
 ## Lo que estoy construyendo
 
 - **[RusTidal-desktop](https://github.com/MaxiGP0/RusTidal-desktop)**: cliente de escritorio no oficial de TIDAL, escrito en Rust con egui y mpv. Tiene instalador para Windows con actualizaciones automáticas firmadas, tarball para Linux, descargas offline y letras sincronizadas. La CI corre en Windows, Linux y macOS.
-- **[opencode-session-bridge](https://github.com/MaxiGP0/opencode-session-bridge)**: plugin para OpenCode v2 que abre, sigue y coordina otras sesiones de OpenCode como sesiones reales e independientes, que quedan en la lista y se pueden retomar después. Está en TypeScript, con tests y publicado en npm.
+- **[opencode-session-bridge](https://github.com/MaxiGP0/opencode-session-bridge)**: plugin para OpenCode v2 que abre, sigue y coordina otras sesiones de OpenCode como sesiones reales e independientes, que quedan en la lista y se pueden retomar después. Está en TypeScript, con tests, y se instala desde GitHub con un solo comando.
 - **[OpenBook](https://github.com/MaxiGP0/OpenBook)**: cuaderno de notas manuscritas para Android, local y sin nube, pensado para tablets modestas con lápiz capacitivo. Lo hago en Kotlin y Jetpack Compose; la 1.0.0 ya está firmada y el rendimiento está medido en una tablet real.
 - **[Modena](https://www.pegodev.com.ar/casos/modena) y [PeGo dev](https://www.pegodev.com.ar/)**: Modena es una PWA que ordena el circuito de pedidos de una distribuidora, desde la venta en la calle hasta la facturación y el control posterior. La entregué a un cliente y sigue en uso. PeGo dev es mi estudio, y PeGo es mi propio sistema de gestión de clientes, cobros y credenciales, hecho con Next.js, TypeScript y MongoDB.
 

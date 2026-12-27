@@ -12,9 +12,9 @@ I like understanding how things work under the hood and then building them: desk
 ## What I'm building
 
 - **[RusTidal-desktop](https://github.com/MaxiGP0/RusTidal-desktop)**: an unofficial TIDAL desktop client written in Rust with egui and mpv. It ships a Windows installer with signed automatic updates, a Linux tarball, offline downloads, and synced lyrics. CI runs on Windows, Linux, and macOS.
-- **[opencode-session-bridge](https://github.com/MaxiGP0/opencode-session-bridge)**: an OpenCode v2 plugin that opens, follows, and coordinates other OpenCode sessions as real, independent sessions that stay in the session list and can be resumed later. Written in TypeScript, with tests, and published on npm.
+- **[opencode-session-bridge](https://github.com/MaxiGP0/opencode-session-bridge)**: an OpenCode v2 plugin that opens, follows, and coordinates other OpenCode sessions as real, independent sessions that stay in the session list and can be resumed later. Written in TypeScript, with tests, and installable from GitHub with a single command.
 - **[OpenBook](https://github.com/MaxiGP0/OpenBook)**: a local-first handwriting notebook for Android, built for modest tablets with a capacitive stylus. I write it in Kotlin and Jetpack Compose; version 1.0.0 is signed and its performance is measured on a real tablet.
-- **[Modena](https://www.pegodev.com.ar/casos/modena) and [PeGo dev](https://www.pegodev.com.ar/)**: Modena is a PWA that runs a distributor's entire order flow, from street sales to invoicing and post-invoice checks. I delivered it to a client and it's still in use. PeGo dev is my studio, and PeGo is my own client, payment, and credentials management system, built with Next.js, TypeScript, and MongoDB.
+- **[Modena](https://www.pegodev.com.ar/casos/modena) and [PeGo dev](https://www.pegodev.com.ar/)**: Modena is a PWA that runs a distributor's entire order flow, from street sales to invoicing and post-invoice checks. I delivered it to a client and it's still in use. PeGo dev is my studio, and PeGo is my own system for managing clients, collections, and credentials, built with Next.js, TypeScript, and MongoDB.
 
 ## Other things I've built
 
